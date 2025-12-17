@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot name="DRONE">
+
+    <!-- MATERIALS -->
+    <material name="black">
+        <color rgba="0 0 0 1"/>
+    </material>
+
+    <material name="yellow">
+        <color rgba="1 1 0 1"/>
+    </material>
+
+    <material name="red">
+        <color rgba="1 0 0 1"/>
+    </material>
+
+    <material name="cyan">
+        <color rgba="0 1 1 1"/>
+    </material>
+
+    <!-- FUSELAGE -->
+    <link name="Fuselage">
+        <visual>
+            <geometry>
+                <box size="0.30 0.30 0.10"/>
+            </geometry>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <material name="black"/>
+        </visual>
+    </link>
+
+    <!-- ARM -->
+    <link name="ArmA">
+        <visual>
+            <geometry>
+                <box size="0.5 0.1 0.1"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+    </link>
+    <link name="ArmC">
+        <visual>
+            <geometry>
+                <box size="0.5 0.1 0.1"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+    </link>
+    <link name="ArmB">
+        <visual>
+            <geometry>
+                <box size="0.5 0.1 0.1"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+    </link>
+    <link name="ArmD">
+        <visual>
+            <geometry>
+                <box size="0.5 0.1 0.1"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+    </link>
+    <!-- Camera and battery -->
+    <link name="camera">
+      <visual>
+        <geometry>
+            <box size="0.3 0.08 0.08"/>
+        </geometry>
+        <material name="yellow"/>
+      </visual>
+    </link>
+    <link name="Battery">
+      <visual>
+        <geometry>
+            <box size="0.1 0.1 0.08 "/>
+        </geometry>
+        <material name="red"/>
+      </visual>
+    </link>
+    <!-- MOTORS -->
+    <link name="motorA">
+     <visual>
+        <geometry>
+            <cylinder radius="0.026" length="0.15"/>
+        </geometry>
+        <material name="red"/>
+     </visual>
+    </link>
+
+   <link name="motorB">
+     <visual>
+        <geometry>
+            <cylinder radius="0.026" length="0.15"/>
+        </geometry>
+        <material name="red"/>
+     </visual>
+   </link>
+
+  <link name="motorC">
+    <visual>
+        <geometry>
+            <cylinder radius="0.026" length="0.15"/>
+        </geometry>
+        <material name="red"/>
+    </visual>
+  </link>
+
+  <link name="motorD">
+    <visual>
+        <geometry>
+            <cylinder radius="0.026" length="0.15"/>
+        </geometry>
+        <material name="red"/>
+    </visual>
+  </link>
+  <!-- MOTOR HOLDER -->
+  <link name="HolderA">
+     <visual>
+        <geometry>
+            <cylinder radius="0.05" length="0.1"/>
+        </geometry>
+        <material name="black"/>
+     </visual>
+    </link>
+
+   <link name="HolderB">
+     <visual>
+        <geometry>
+            <cylinder radius="0.05" length="0.1"/>
+        </geometry>
+        <material name="black"/>
+     </visual>
+   </link>
+
+  <link name="HolderC">
+    <visual>
+        <geometry>
+            <cylinder radius="0.05" length="0.1"/>
+        </geometry>
+        <material name="black"/>
+    </visual>
+  </link>
+
+  <link name="HolderD">
+    <visual>
+        <geometry>
+            <cylinder radius="0.05" length="0.1"/>
+        </geometry>
+        <material name="black"/>
+    </visual>
+  </link>
+  <!-- PROPELLERS -->
+  <link name="PropA1">
+    <visual>
+        <geometry>
+            <box size="0.3 0.02 0.00004"/>
+        </geometry>
+        <origin xyz="0 0 0.075"/>
+        <material name="cyan"/>
+    </visual>
+</link>
+<link name="PropA2">
+    <visual>
+        <geometry>
+            <box size="0.3 0.02 0.00004"/>
+        </geometry>
+        <origin xyz="0 0 0.075"/>
+        <material name="cyan"/>
+    </visual>
+</link>
+<link name="PropB1">
+    <visual>
+        <geometry>
+            <box size="0.3 0.02 0.00004"/>
+        </geometry>
+        <origin xyz="0 0 0.075"/>
+        <material name="cyan"/>
+    </visual>
+</link>
+<link name="PropB2">
+    <visual>
+        <geometry>
+            <box size="0.3 0.02 0.00004"/>
+        </geometry>
+        <origin xyz="0 0 0.075"/>
+        <material name="cyan"/>
+    </visual>
+</link>
+<link name="PropC1">
+    <visual>
+        <geometry>
+            <box size="0.3 0.02 0.00004"/>
+        </geometry>
+        <origin xyz="0 0 0.075"/>
+        <material name="cyan"/>
+    </visual>
+</link>
+<link name="PropC2">
+    <visual>
+        <geometry>
+            <box size="0.3 0.02 0.00004"/>
+        </geometry>
+        <origin xyz="0 0 0.075"/>
+        <material name="cyan"/>
+    </visual>
+</link>
+<link name="PropD1">
+    <visual>
+        <geometry>
+            <box size="0.3 0.02 0.00004"/>
+        </geometry>
+        <origin xyz="0 0 0.075"/>
+        <material name="cyan"/>
+    </visual>
+</link>
+<link name="PropD2">
+    <visual>
+        <geometry>
+            <box size="0.3 0.02 0.00004"/>
+        </geometry>
+        <origin xyz="0 0 0.075"/>
+        <material name="cyan"/>
+    </visual>
+</link>
+<!-- LANDING AID -->
+<link name="LandA">
+    <visual>
+        <geometry>
+            <cylinder radius="0.018" length="0.08"/>
+        </geometry>
+        <material name="yellow"/>
+    </visual>
+</link>
+<link name="LandB">
+    <visual>
+        <geometry>
+            <cylinder radius="0.018" length="0.08"/>
+        </geometry>
+        <material name="yellow"/>
+    </visual>
+</link>
+<link name="LandC">
+    <visual>
+        <geometry>
+            <cylinder radius="0.018" length="0.08"/>
+        </geometry>
+        <material name="yellow"/>
+    </visual>
+</link>
+<link name="LandD">
+    <visual>
+        <geometry>
+            <cylinder radius="0.018" length="0.08"/>
+        </geometry>
+        <material name="yellow"/>
+    </visual>
+</link>
+
+
+        
+
+    <!-- JOINT -->
+    <joint name="ArmA_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="ArmA"/>
+        <origin xyz="0.15 0.15 0  " rpy="0 0 0.785"/>
+    </joint>
+    <joint name="ArmC_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="ArmC"/>
+        <origin xyz="-0.15 -0.15 0  " rpy="0 0 0.785"/>
+    </joint>
+    <joint name="ArmB_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="ArmB"/>
+        <origin xyz="-0.15 0.15 0  " rpy="0 0 -0.785"/>
+    </joint>
+    <joint name="ArmD_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="ArmD"/>
+        <origin xyz="0.15 -0.15 0  " rpy="0 0 -0.785"/>
+    </joint>
+    <joint name="camera_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="camera"/>
+        <origin xyz="0 0 -0.05 " />
+    </joint>
+    <joint name="motorA_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="motorA"/>
+        <origin xyz="0.3 0.3 0.05 " rpy="0 0 0"/>
+    </joint>
+    <joint name="motorB_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="motorB"/>
+        <origin xyz="-0.3 0.3 0.05 " rpy="0 0 0"/>
+    </joint>
+    <joint name="motorC_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="motorC"/>
+        <origin xyz="-0.3 -0.3 0.05 " rpy="0 0 0"/>
+    </joint>
+    <joint name="motorD_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="motorD"/>
+        <origin xyz="0.3 -0.3 0.05 " rpy="0 0 0"/>
+    </joint>
+    <joint name="HolderA_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="HolderA"/>
+        <origin xyz="0.3 0.3 0.05 " rpy="0 0 0"/>
+    </joint>
+    <joint name="HolderB_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="HolderB"/>
+        <origin xyz="-0.3 0.3 0.05 " rpy="0 0 0"/>
+    </joint>
+    <joint name="HolderC_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="HolderC"/>
+        <origin xyz="-0.3 -0.3 0.05 " rpy="0 0 0"/>
+    </joint>
+    <joint name="HolderD_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="HolderD"/>
+        <origin xyz="0.3 -0.3 0.05 " rpy="0 0 0"/>
+    </joint>
+    <joint name="PropA1_motor" type="continuous">
+        <parent link="motorA"/>
+        <child link="PropA1"/>
+        <origin xyz=" 0 0 0 " rpy="0 0 0"/>
+        <axis xyz="0 0 1"/>
+    </joint>
+    <joint name="PropA2_PropA1" type="fixed">
+        <parent link="PropA1"/>
+        <child link="PropA2"/>
+        <origin xyz=" 0 0 0 " rpy="0 0 1.5708 "/>
+        
+    </joint>
+     <joint name="PropB1_motorB" type="continuous">
+        <parent link="motorB"/>
+        <child link="PropB1"/>
+        <origin xyz=" 0 0 0 " rpy="0 0 0"/>
+        <axis xyz="0 0 1"/>
+    </joint>
+    <joint name="PropB2_PropB1" type="fixed">
+        <parent link="PropB1"/>
+        <child link="PropB2"/>
+        <origin xyz=" 0 0 0 " rpy="0 0 1.5708 "/>
+        
+    </joint>
+     <joint name="PropC1_motorC" type="continuous">
+        <parent link="motorC"/>
+        <child link="PropC1"/>
+        <origin xyz=" 0 0 0 " rpy="0 0 0"/>
+        <axis xyz="0 0 1"/>
+    </joint>
+    <joint name="PropC2_PropC1" type="fixed">
+        <parent link="PropC1"/>
+        <child link="PropC2"/>
+        <origin xyz=" 0 0 0 " rpy="0 0 1.5708 "/>
+        
+    </joint>
+     <joint name="PropD1_motorD" type="continuous">
+        <parent link="motorD"/>
+        <child link="PropD1"/>
+        <origin xyz=" 0 0 0 " rpy="0 0 0"/>
+        <axis xyz="0 0 1"/>
+    </joint>
+    <joint name="PropD2_PropD1" type="fixed">
+        <parent link="PropD1"/>
+        <child link="PropD2"/>
+        <origin xyz=" 0 0 0 " rpy="0 0 1.5708 "/>
+     </joint> 
+     <joint name="LandA_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="LandA"/>
+        <origin xyz="0.3 0.3 -0.05 " rpy="0 0 0"/>
+    </joint>
+    <joint name="LandB_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="LandB"/>
+        <origin xyz="0.3 -0.3 -0.05 " rpy="0 0 0"/>
+    </joint>
+    <joint name="LandC_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="LandC"/>
+        <origin xyz="-0.3 -0.3 -0.05 " rpy="0 0 0"/>
+    </joint>
+    <joint name="LandD_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="LandD"/>
+        <origin xyz="-0.3 0.3 -0.05 " rpy="0 0 0"/>
+    </joint>
+    <joint name="Battery_base" type="fixed">
+        <parent link="Fuselage"/>
+        <child link="Battery"/>
+        <origin xyz="0 0 0.05  " rpy="0 0 0"/>
+    </joint>
+
+ 
+</robot>
